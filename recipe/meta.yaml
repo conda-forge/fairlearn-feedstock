@@ -1,4 +1,4 @@
-{% set version = "0.15.0" %}
+{% set version = "0.16.0" %}
 
 package:
   name: fairlearn
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://github.com/fairlearn/fairlearn/archive/v{{ version }}.tar.gz
-  sha256: 4ac722fd09f03d15f53c4a8d3d574864b4235220632e0c6e428ee48a2111b0e3
+  sha256: 3884bedbdfe37c8523da00c56a65211b80c403a9a0a358e01c1c1e89a7eb917b
 
 build:
   number: 0
